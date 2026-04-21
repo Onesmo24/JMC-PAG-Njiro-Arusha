@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Jerusalem Mission Centre — Njiro, Arusha: address, phone, WhatsApp, and visiting information." />
+    <title>Contact — Jerusalem Mission Centre</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <!--
+      CONTENT SWAP:
+      - Phone, WhatsApp, email, social URLs in this page
+      - Map embed src / link
+      - Giving details in #give
+      - Also update assets/js/main.js → contactEmail (search: placeholder@example.com) so the mailto draft matches.
+    -->
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">JMC</span>
+          <span class="brand__text">
+            <span class="brand__name">Jerusalem Mission Centre</span>
+            <span class="brand__tag">Njiro, Arusha</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav id="site-nav" class="nav" data-nav aria-label="Primary">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Home</a></li>
+            <li><a class="nav__link" href="about.html">About</a></li>
+            <li><a class="nav__link" href="ministries.html">Ministries</a></li>
+            <li><a class="nav__link" href="media.html#live">Watch live</a></li>
+            <li><a class="nav__link" href="prayer-fasting.html">Prayer &amp; fasting</a></li>
+            <li><a class="nav__link" href="social-justice.html">Social justice</a></li>
+            <li><a class="nav__link" href="events.html">Events</a></li>
+            <li><a class="nav__link" href="news.html">News</a></li>
+            <li><a class="nav__link" href="blog.html">Blog</a></li>
+            <li><a class="nav__link" href="galleries.html">Galleries</a></li>
+            <li><a class="nav__link" href="media.html">Media</a></li>
+            <li><a class="nav__link" href="giving.html">Giving</a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav__cta">
+            <a class="btn btn--primary" href="contact.html">Plan a visit</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <div class="backdrop" data-nav-backdrop aria-hidden="true"></div>
+
+    <main id="main">
+      <section class="section section--alt" aria-labelledby="contact-title">
+        <div class="container">
+          <p class="pill">We’d love to meet you</p>
+          <h1 id="contact-title" class="section__title">Contact &amp; visit</h1>
+          <p class="section__intro" style="max-width: 40rem">
+            Replace every placeholder below with your official church contact information. The form prepares a
+            <strong>mailto</strong> draft in your email app — no messages are stored on a server in this version.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="details-title">
+        <div class="container grid-2">
+          <div>
+            <h2 id="details-title" class="section__title">Office &amp; directions</h2>
+            <ul class="contact-details">
+              <li><strong>Address:</strong> Njiro, Arusha, Tanzania — street / landmark TBC</li>
+              <li><strong>Phone:</strong> +255 000 000 000 (placeholder)</li>
+              <li><strong>Email:</strong> <a href="mailto:placeholder@example.com">placeholder@example.com</a></li>
+              <li>
+                <strong>WhatsApp:</strong>
+                <a href="https://wa.me/255000000000" rel="noopener noreferrer" target="_blank">Chat (placeholder)</a>
+              </li>
+            </ul>
+            <p style="margin-top: var(--space-5)">
+              <a
+                class="btn btn--outline"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Njiro%20Arusha%20Tanzania"
+                rel="noopener noreferrer"
+                target="_blank"
+                >Open in Google Maps</a
+              >
+            </p>
+          </div>
+          <div class="notice" role="note">
+            <strong>Map embed (optional):</strong> paste a Google Maps iframe below when you have the exact location.
+            For now this box explains the next step so visitors still have a working map link.
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" aria-labelledby="form-title">
+        <div class="container grid-2">
+          <div>
+            <h2 id="form-title" class="section__title">Send a message</h2>
+            <p class="section__intro">Required fields help us respond quickly. After submit, use “Open email app”.</p>
+            <form class="contact-form" data-contact-form>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Prepare email</button>
+              <a class="btn btn--outline" data-mailto-open href="#" hidden>Open email app</a>
+            </form>
+            <div class="form-success" data-form-success role="status" aria-live="polite"></div>
+          </div>
+          <div id="give">
+            <h2 class="section__title">Giving</h2>
+            <p class="section__intro">
+              <!-- PLACEHOLDER: M-Pesa business number, bank name, account title, and any online giving link. -->
+              Tithes and offerings support the gospel work of the church. Official M-Pesa / bank details will be listed
+              here once approved for public display.
+            </p>
+            <p class="section__intro">
+              If you prefer to give in person, use the offering time during Sunday services or contact the office for a
+              receipt.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" aria-labelledby="nl-contact-title">
+        <div class="container grid-2">
+          <div>
+            <h2 id="nl-contact-title" class="section__title">Subscribe for updates</h2>
+            <p class="section__intro">Same flow as the home page — prepares a subscription email for your office team.</p>
+          </div>
+          <div data-newsletter-wrap>
+            <form class="newsletter" data-newsletter-form>
+              <div class="newsletter__row">
+                <label class="visually-hidden" for="nl-email-contact">Email address</label>
+                <input
+                  id="nl-email-contact"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@example.com"
+                />
+                <button class="btn btn--primary" type="submit">Subscribe</button>
+              </div>
+            </form>
+            <div class="newsletter-thanks" data-newsletter-thanks hidden></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div>
+          <h2 class="site-footer__title">Jerusalem Mission Centre</h2>
+          <p class="site-footer__text">Njiro, Arusha, Tanzania — a community following Jesus and serving our city.</p>
+          <div class="site-footer__social">
+            <a href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">Facebook</a>
+            <a href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank">YouTube</a>
+            <a href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">Instagram</a>
+          </div>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Explore</h2>
+          <ul class="site-footer__list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="ministries.html">Ministries</a></li>
+            <li><a href="media.html#live">Watch live</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="galleries.html">Galleries</a></li>
+            <li><a href="prayer-fasting.html">Prayer &amp; fasting</a></li>
+            <li><a href="social-justice.html">Social justice</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="site-footer__title">Visit</h2>
+          <ul class="site-footer__list">
+            <li><a href="events.html">Events</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="giving.html">Giving</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container site-footer__bottom site-footer__bottom--split">
+        <p>© <span data-year></span> Jerusalem Mission Centre — Njiro, Arusha. All rights reserved.</p>
+        <a class="footer-back-top" href="#top">Back to top</a>
+      </div>
+    </footer>
+    <button type="button" class="back-to-top" data-back-to-top hidden aria-label="Back to top">↑</button>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
